@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# store names, sales reports and trained models stay on your computer
+easy_automation/data/
